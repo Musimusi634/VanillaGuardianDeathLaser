@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "io.github.musimusi634.guardiandeathlaser.mixin",
+  "refmap": "mixin.refmap.json",
+  "mixins": [
+    "GuardianAttackGoalMixin"
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "GuardianMixin"
+  ]
+}
