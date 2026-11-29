@@ -3,5 +3,5 @@
   
   
 [Draconic Evolution](https://github.com/Draconic-Inc/Draconic-Evolution) からのコードが含まれます。  
-ライセンスは独自部分にのみ適用されます。Draconic Evolutionからの部分などには適用されません。  
+[ライセンス](LICENSE)は独自部分にのみ適用されます。Draconic Evolutionからの部分などには適用されません。  
 アイデアはkosianodanngooによる物です。  
