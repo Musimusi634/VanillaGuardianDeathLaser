@@ -1,10 +1,9 @@
 {
   "required": true,
   "package": "io.github.musimusi634.guardiandeathlaser.mixin",
-  "refmap": "mixin.refmap.json",
+  "refmap": "refmap.guardian_death_laser.json",
   "mixins": [
     "GuardianAttackGoalMixin"
-
   ],
   "injectors": {
     "defaultRequire": 1
